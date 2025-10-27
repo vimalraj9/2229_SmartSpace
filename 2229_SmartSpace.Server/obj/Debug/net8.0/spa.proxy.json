@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:62592",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "C:\\Users\\vimal\\source\\repos\\vimalraj9\\2229_SmartSpace\\2229_SmartSpace.Server\\..\\2229_smartspace.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}
